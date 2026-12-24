@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="[اسم المدرس]: دروس [المادة] للمرحلة [المرحلة]، حجز حصة تجريبية ومتابعة ولي الأمر عبر واتساب.">
+<title>قالب موقع مدرس خصوصي — [اسم المدرس]</title>
+<style>:root{--bg:#f7f7fd;--card:#ffffff;--ink:#232044;--muted:#5d5a7d;--line:#e2e0f2;--p1:#4338ca;--p2:#7c3aed;--p3:#f59e0b;--soft:#e0e7ff;--accent:#fbbf24}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:inherit}img,svg{max-width:100%}
+.wrap{max-width:1140px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;text-decoration:none}
+.logo-badge{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--p1),var(--p2));color:#fff;box-shadow:0 8px 20px -8px var(--p1)}
+.logo-badge svg{width:23px;height:23px}
+nav.links{display:flex;gap:22px;flex-wrap:wrap}
+nav.links a{text-decoration:none;font-weight:600;color:var(--muted);font-size:15px}
+nav.links a:hover{color:var(--p1)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:#25d366;color:#06351a;padding:13px 26px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;box-shadow:0 12px 26px -12px #25d366;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:#ffffff22;color:#fff;border:1.5px solid #ffffff88;box-shadow:none}
+.btn.primary{background:linear-gradient(135deg,var(--p1),var(--p2));color:#fff;box-shadow:0 12px 26px -12px var(--p1)}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(130deg,var(--p1),var(--p2) 60%,var(--p3));border-radius:0 0 44px 44px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(560px 320px at 85% -10%,#ffffff40,transparent 60%),radial-gradient(480px 300px at 5% 110%,#00000033,transparent 60%)}
+.hero .pattern{position:absolute;inset:0;opacity:.16;pointer-events:none}
+.hero-in{position:relative;padding:78px 0 88px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;background:#ffffff26;border:1px solid #ffffff55;padding:6px 14px;border-radius:999px;font-size:13.5px;font-weight:700}
+h1{font-size:clamp(34px,5.6vw,58px);line-height:1.25;margin:18px 0 14px;font-weight:900}
+.hero p.lead{font-size:clamp(16.5px,2.2vw,19.5px);opacity:.94;margin:0 0 28px;max-width:34em}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-card{background:#fffffff2;color:var(--ink);border-radius:26px;padding:26px;box-shadow:0 30px 60px -25px #0009}
+.hero-card h3{margin:0 0 6px;font-size:19px}
+.hero-card ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:11px}
+.hero-card li{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:15px}
+.hero-card .ic{width:21px;height:21px;color:var(--p1);flex:none;margin-top:3px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-42px;position:relative;z-index:2}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;text-align:center;box-shadow:0 18px 38px -24px #0006}
+.stat b{display:block;font-size:27px;color:var(--p1);line-height:1.2}
+.stat span{color:var(--muted);font-size:14px;font-weight:600}
+section{padding:74px 0 8px}
+.sec-head{max-width:640px;margin-bottom:34px}
+.sec-head .kicker{color:var(--p1);font-weight:900;font-size:14px;letter-spacing:.04em}
+h2{font-size:clamp(27px,4vw,38px);margin:6px 0 8px;line-height:1.35;font-weight:900}
+.sec-head p{color:var(--muted);margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+.about-art{border-radius:28px;min-height:330px;position:relative;overflow:hidden;background:linear-gradient(140deg,var(--p2),var(--p1));display:grid;place-items:center;color:#fff}
+.about-art svg.big{width:150px;height:150px;opacity:.95;filter:drop-shadow(0 18px 30px #0006)}
+.about-art .tag{position:absolute;bottom:18px;inset-inline-start:18px;background:#fffffff0;color:var(--ink);border-radius:14px;padding:10px 16px;font-weight:800;font-size:14px}
+.checks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.checks li{display:flex;gap:11px;font-weight:600}
+.checks .ic{width:22px;height:22px;color:var(--p1);flex:none;margin-top:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 24px 44px -26px #0007}
+.card .ic-wrap{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--soft),transparent);color:var(--p1);margin-bottom:16px}
+.card .ic-wrap svg{width:27px;height:27px}
+.card h3{margin:0 0 7px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.pricing{align-items:stretch}
+.plan{display:flex;flex-direction:column}
+.plan .price{font-size:36px;font-weight:900;color:var(--p1);line-height:1.2;margin:8px 0}
+.plan ul{list-style:none;padding:0;margin:14px 0 22px;display:grid;gap:9px;color:var(--muted);font-size:15px}
+.plan ul li:before{content:"✓";color:var(--p1);font-weight:900;margin-inline-end:9px}
+.plan .btn{margin-top:auto;justify-content:center}
+.plan.featured{background:linear-gradient(150deg,var(--p1),var(--p2));color:#fff;border:0;transform:scale(1.03);box-shadow:0 30px 55px -28px var(--p1)}
+.plan.featured .price,.plan.featured ul li:before{color:#fff}
+.plan.featured p,.plan.featured ul{color:#ffffffdd}
+.badge{align-self:flex-start;background:var(--accent);color:#3a2a00;font-size:12.5px;font-weight:900;padding:4px 12px;border-radius:999px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.tile{border-radius:22px;min-height:205px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px;color:#fff;font-weight:800}
+.tile svg{position:absolute;top:18px;inset-inline-end:18px;width:44px;height:44px;opacity:.85}
+.tile small{display:block;font-weight:600;opacity:.9;font-size:13px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.step:before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--p1),var(--p2));color:#fff;font-weight:900;margin-bottom:14px}
+.step h3{margin:0 0 6px;font-size:17.5px}.step p{margin:0;color:var(--muted);font-size:15px}
+.review .stars{color:#f5a623;letter-spacing:3px;font-size:17px}
+.review .who{display:flex;gap:12px;align-items:center;margin-top:18px}
+.avatar{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--p1),var(--p2));color:#fff;font-weight:900}
+.review .who b{display:block;line-height:1.3}.review .who span{color:var(--muted);font-size:13.5px}
+.note{color:var(--muted);font-size:14px;margin-top:16px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:12px 0}
+summary{cursor:pointer;font-weight:800}
+details p{color:var(--muted);margin:10px 0 2px}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:38px;align-items:start;background:linear-gradient(140deg,var(--p1),var(--p2));color:#fff;border-radius:30px;padding:42px;margin-bottom:74px}
+.book h2{color:#fff}.book p{opacity:.93}
+form{background:#fffffff5;color:var(--ink);border-radius:22px;padding:26px;display:grid;gap:12px}
+label{font-weight:700;font-size:14.5px}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);font-family:inherit;font-size:15.5px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--p1);border-color:transparent}
+footer{border-top:1px solid var(--line);padding:38px 0 110px;color:var(--muted);font-size:14.5px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.wa-float{position:fixed;bottom:22px;inset-inline-end:22px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 16px 34px -12px #25d366;color:#fff;text-decoration:none;transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:31px;height:31px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){.hero-in,.about,.book{grid-template-columns:1fr}.plan.featured{transform:none}nav.links{display:none}.stats{grid-template-columns:1fr 1fr 1fr;gap:9px}.stat{padding:14px 8px}.stat b{font-size:21px}.book{padding:28px 20px}section{padding:56px 0 4px}}
+@media(max-width:480px){.stats{grid-template-columns:1fr}.hero-in{padding:56px 0 70px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><span class="logo-badge"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4L2 9l10 5 10-5-10-5zM6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 9v5"/></svg></span>[اسم المدرس]</a>
+<nav class="links"><a href="#about">عن المدرس</a><a href="#services">المواد والصفوف</a><a href="#pricing">الأسعار</a><a href="#gallery">من الحصص</a><a href="#reviews">الآراء</a><a href="#faq">الأسئلة</a></nav>
+<a class="btn" href="#booking">احجز الآن</a>
+</div></header>
+
+<div class="hero"><svg class="pattern" viewBox="0 0 1140 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="90" cy="60" r="46" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="150" cy="60" r="46" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="120" cy="110" r="46" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="980" cy="300" r="60" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="1040" cy="300" r="60" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="1010" cy="360" r="60" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="560" cy="40" r="30" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="620" cy="40" r="30" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="60" cy="180" r="3" fill="#fff"/><circle cx="60" cy="420" r="3" fill="#fff"/><circle cx="150" cy="180" r="3" fill="#fff"/><circle cx="150" cy="420" r="3" fill="#fff"/><circle cx="240" cy="180" r="3" fill="#fff"/><circle cx="240" cy="420" r="3" fill="#fff"/><circle cx="330" cy="180" r="3" fill="#fff"/><circle cx="330" cy="420" r="3" fill="#fff"/><circle cx="420" cy="180" r="3" fill="#fff"/><circle cx="420" cy="420" r="3" fill="#fff"/><circle cx="510" cy="180" r="3" fill="#fff"/><circle cx="510" cy="420" r="3" fill="#fff"/><circle cx="600" cy="180" r="3" fill="#fff"/><circle cx="600" cy="420" r="3" fill="#fff"/><circle cx="690" cy="180" r="3" fill="#fff"/><circle cx="690" cy="420" r="3" fill="#fff"/><circle cx="780" cy="180" r="3" fill="#fff"/><circle cx="780" cy="420" r="3" fill="#fff"/><circle cx="870" cy="180" r="3" fill="#fff"/><circle cx="870" cy="420" r="3" fill="#fff"/><circle cx="960" cy="180" r="3" fill="#fff"/><circle cx="960" cy="420" r="3" fill="#fff"/><circle cx="1050" cy="180" r="3" fill="#fff"/><circle cx="1050" cy="420" r="3" fill="#fff"/></svg><div class="wrap hero-in">
+<div>
+<span class="eyebrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3zM19 15l.9 2.6L22.5 18.5l-2.6.9L19 22l-.9-2.6-2.6-.9 2.6-.9L19 15z"/></svg> [المادة] — المرحلة [المرحلة] في [المدينة/أونلاين]</span>
+<h1>دروس خصوصية تبني الأساس صح</h1>
+<p class="lead">[المادة] للمرحلة [المرحلة] بخبرة [عدد] سنة: شرح مبسط وتدريبات متدرجة ومتابعة واضحة لولي الأمر بعد كل حصة.</p>
+<div class="hero-cta"><a class="btn" href="https://wa.me/[رقم-واتساب-بدون-علامة-زائد]"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg> تواصل واتساب</a><a class="btn ghost" href="#pricing">شوف الأسعار</a></div>
+</div>
+<aside class="hero-card"><h3>ليه أولياء الأمور بيختاروني؟</h3><p style="color:var(--muted);margin:0">اكتب هنا أقوى 3 أسباب عندك، زي:</p><ul><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>خطة حسب مستوى الطالب مش منهج واحد للكل</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>تقرير متابعة لولي الأمر بعد كل حصة</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>حصة تجريبية أولى قبل الاشتراك</span></li></ul></aside>
+</div></div>
+
+<div class="wrap"><div class="stats"><div class="stat"><b>[عدد]</b><span>سنوات خبرة</span></div><div class="stat"><b>[عدد]+</b><span>طالب اتعلم معايا</span></div><div class="stat"><b>[عدد]</b><span>حصص أسبوعيًا متاحة</span></div></div></div>
+
+<section id="about"><div class="wrap about">
+<div class="about-art reveal"><svg class="big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4L2 9l10 5 10-5-10-5zM6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 9v5"/></svg><span class="tag">🎓 [المؤهل] — خبرة [عدد] سنة</span></div>
+<div class="reveal"><div class="sec-head" style="margin:0"><span class="kicker">عنّا</span><h2>مدرس بيشرح على قد الطالب، وبيتابع مع ولي الأمر</h2><p>اكتب هنا مؤهلك وخبرتك وأسلوبك في التدريس وطريقة متابعة ولي الأمر. الصدق والوضوح هما اللي بيبنوا ثقة ولي الأمر.</p></div>
+<ul class="checks"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>تقييم مستوى مجاني قبل البدء</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>واجبات قصيرة وتصحيح أول بأول</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>مراجعات مركزة قبل الامتحانات</span></li></ul></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">خدماتنا</span><h2>المواد والصفوف</h2><p>حط موادك وصفوفك الحقيقية هنا، ووضّح الحضوري والأونلاين.</p></div>
+<div class="grid"><article class="card reveal"><div class="ic-wrap"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2V5zM4 19a2 2 0 012-2h13"/></svg></div><h3>[المادة الأولى]</h3><p>للصفوف [من–إلى]: تأسيس ومتابعة وواجبات وتصحيح.</p></article><article class="card reveal"><div class="ic-wrap"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div><h3>[المادة الثانية]</h3><p>شرح مبسط وتدريبات متدرجة ومراجعة قبل الامتحان.</p></article><article class="card reveal"><div class="ic-wrap"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4L2 9l10 5 10-5-10-5zM6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 9v5"/></svg></div><h3>تأسيس وخط</h3><p>خطة فردية حسب مستوى الطالب في القراءة والكتابة والحساب.</p></article><article class="card reveal"><div class="ic-wrap"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16 4.6a3.5 3.5 0 010 6.8M17.5 15.3c2 .6 3.5 2.1 4 4.7"/></svg></div><h3>مجموعات صغيرة</h3><p>عدد محدود عشان كل طالب ياخد حقه في الشرح والأسئلة.</p></article><article class="card reveal"><div class="ic-wrap"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2zM3 10h18M8 3v4M16 3v4"/></svg></div><h3>مراجعة ليلة الامتحان</h3><p>مراجعة مركزة وأهم الأسئلة وطريقة الحل في وقت الامتحان.</p></article><article class="card reveal"><div class="ic-wrap"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></div><h3>متابعة ولي الأمر</h3><p>تقرير قصير بعد كل حصة: اتعلمنا إيه وإيه الواجب.</p></article></div>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">الأسعار</span><h2>أسعار واضحة من غير مفاجآت</h2><p>حط أسعارك الحقيقية هنا. الحصة التجريبية الأولى [مجانية/بسعر رمزي] حسب نظامك.</p></div>
+<div class="grid pricing"><article class="card plan reveal"><h3>حصة فردية</h3><div class="price">[السعر]</div><p>تركيز كامل على طالب واحد.</p><ul><li>مدة الحصة [ ] دقيقة</li><li>خطة حسب المستوى</li><li>تقرير متابعة لولي الأمر</li></ul><a class="btn primary" href="#booking">اختر الباقة</a></article><article class="card plan featured reveal"><span class="badge">الأكثر طلبًا</span><h3>مجموعة صغيرة</h3><div class="price">[السعر]</div><p>الأكثر طلبًا — سعر أقل وتفاعل أكتر.</p><ul><li>عدد الطلاب [ ] كحد أقصى</li><li>واجبات وتصحيح</li><li>مراجعات دورية</li></ul><a class="btn" href="#booking">اختر الباقة</a></article><article class="card plan reveal"><h3>مراجعة امتحان</h3><div class="price">[السعر]</div><p>قبل الامتحان بأيام.</p><ul><li>مراجعة مركزة للمنهج</li><li>أهم الأسئلة المتوقعة</li><li>تدريب على إدارة الوقت</li></ul><a class="btn primary" href="#booking">اختر الباقة</a></article></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">المعرض</span><h2>من أجواء الحصص</h2><p>دي أماكن مخصصة للصور — استبدل كل مربع بصورة حقيقية من شغلك بإذن أصحابها.</p></div>
+<div class="gallery"><div class="tile reveal" style="background:linear-gradient(140deg,#4338ca,#7c3aed)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2V5zM4 19a2 2 0 012-2h13"/></svg><div>شرح السبورة<small>صورة الشرح هنا</small></div></div><div class="tile reveal" style="background:linear-gradient(140deg,#6d28d9,#c026d3)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><div>تدريبات وحل<small>صورتها هنا</small></div></div><div class="tile reveal" style="background:linear-gradient(140deg,#1d4ed8,#38bdf8)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4L2 9l10 5 10-5-10-5zM6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5M22 9v5"/></svg><div>أوراق عمل<small>صورتها هنا</small></div></div><div class="tile reveal" style="background:linear-gradient(140deg,#7c2d12,#f59e0b)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16 4.6a3.5 3.5 0 010 6.8M17.5 15.3c2 .6 3.5 2.1 4 4.7"/></svg><div>مجموعة صغيرة<small>صورة الحصة هنا</small></div></div><div class="tile reveal" style="background:linear-gradient(140deg,#3730a3,#818cf8)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7 6.6 19.6l1.1-6L3.2 9.4l6.1-.8L12 3z"/></svg><div>تكريم المتفوقين<small>صورته هنا</small></div></div><div class="tile reveal" style="background:linear-gradient(140deg,#581c87,#e879f9)"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2zM3 10h18M8 3v4M16 3v4"/></svg><div>جدول المراجعات<small>صورته هنا</small></div></div></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">إزاي بنشتغل</span><h2>بنبدأ إزاي؟</h2></div>
+<div class="steps"><div class="step reveal"><h3>ابعت واتساب</h3><p>اسم الطالب وصفه والمادة المطلوبة.</p></div><div class="step reveal"><h3>تقييم وحصة تجريبية</h3><p>نحدد المستوى ونجرب حصة قبل الاشتراك.</p></div><div class="step reveal"><h3>خطة ومواعيد ثابتة</h3><p>جدول حصص يناسب المدرسة والبيت.</p></div><div class="step reveal"><h3>متابعة مستمرة</h3><p>تقرير بعد كل حصة ومراجعة قبل الامتحان.</p></div></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">آراء عملائنا</span><h2>أولياء أمور قالوا عنا</h2></div>
+<div class="grid"><article class="card review reveal"><div class="stars">★★★★★</div><p>“اكتب هنا رأي حقيقي بإذن صاحبه عن الشرح والمتابعة.”</p><div class="who"><div class="avatar">[</div><div><b>[اسم ولي الأمر]</b><span>ولي أمر طالب صف [ ]</span></div></div></article><article class="card review reveal"><div class="stars">★★★★★</div><p>“رأي حقيقي تاني عن الالتزام والواجبات والتصحيح.”</p><div class="who"><div class="avatar">[</div><div><b>[اسم ولية الأمر]</b><span>ولية أمر طالبة صف [ ]</span></div></div></article><article class="card review reveal"><div class="stars">★★★★★</div><p>“رأي حقيقي عن المراجعة وهدوء الطالب قبل الامتحان.”</p><div class="who"><div class="avatar">[</div><div><b>[اسم ولي الأمر]</b><span>مراجعة امتحان — صف [ ]</span></div></div></article></div>
+<p class="note">ملحوظة: الآراء اللي فوق أمثلة لشكل القسم — استبدلها بآراء حقيقية وبإذن أصحابها قبل النشر.</p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="sec-head reveal"><span class="kicker">FAQ</span><h2>الأسئلة الشائعة</h2></div>
+<details><summary>الدروس أونلاين أم حضوري؟</summary><p>اكتب هنا نظامك: حضوري في [المكان] أو أونلاين عبر [المنصة] أو الاتنين.</p></details><details><summary>كيف تتم المتابعة؟</summary><p>اكتب هنا طريقة تقرير ولي الأمر وتكراره.</p></details><details><summary>كيف يتم الدفع؟</summary><p>اكتب هنا نظام الدفع: بالحصة أو شهري وطرق الدفع.</p></details><details><summary>هل توجد حصة تجريبية؟</summary><p>اكتب هنا شروط الحصة التجريبية ومدتها.</p></details>
+</div></section>
+
+<section id="booking"><div class="wrap"><div class="book reveal">
+<div><h2>احجز حصة تجريبية</h2><p>املأ البيانات وهنرد عليك على واتساب بموعد مناسب للتقييم والحصة التجريبية.</p><p><strong>مواعيد العمل:</strong> [الأيام والساعات]<br><strong>العنوان:</strong> [المكان أو أونلاين]</p></div>
+<form id="bookForm">
+<div><label for="f-name">الاسم</label><input id="f-name" required placeholder="اكتب اسمك"></div>
+<div><label for="f-phone">رقم الموبايل</label><input id="f-phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+<div><label for="f-service">الخدمة المطلوبة</label><select id="f-service"><option>[المادة الأولى]</option><option>[المادة الثانية]</option><option>تأسيس وخط</option><option>مراجعة امتحان</option></select></div>
+<div><label for="f-msg">تفاصيل طلبك</label><textarea id="f-msg" rows="3" placeholder="اكتب الموعد المناسب أو أي تفاصيل"></textarea></div>
+<button class="btn" type="submit" style="justify-content:center">إرسال عبر واتساب</button>
+</form>
+</div></div></section>
+
+<footer><div class="wrap foot">
+<div><strong>[اسم المدرس]</strong><br>دروس [المادة] للمرحلة [المرحلة] — [المدينة/أونلاين]</div>
+<div>قالب قابل للتعديل — استبدل كل ما بين الأقواس ببياناتك. لا توجد وعود بدرجات أو نتائج؛ التقدم يعتمد على متابعة الطالب والبيت.</div>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/[رقم-واتساب-بدون-علامة-زائد]" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg></a>
+<script>
+// Replace [whatsapp number] placeholders with your number (country code, no + or spaces).
+document.getElementById('bookForm').addEventListener('submit',function(e){e.preventDefault();
+var n=document.getElementById('f-name').value,p=document.getElementById('f-phone').value,
+s=document.getElementById('f-service').value,m=document.getElementById('f-msg').value;
+var text='مرحبًا، أنا '+n+' ورقمي '+p+'. أريد حجز حصة تجريبية في: '+s+'. '+m;
+window.open('https://wa.me/[رقم-واتساب-بدون-علامة-زائد]?text='+encodeURIComponent(text),'_blank');});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>
